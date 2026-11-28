@@ -1,10 +1,10 @@
 {
   "packageName": "com.gy7604.healthbridge",
-  "versionCode": 24,
-  "versionName": "0.9.6",
-  "apkUrl": "https://github.com/gy7604/HealthBridge-Updates/releases/download/v0.9.6/HealthBridge-0.9.6.apk",
-  "sha256": "b6faa294138ee6eaeb26e90d47a3254e1aa4bc677de35ea665d5f9e64edfc093",
-  "sizeBytes": 14587373,
+  "versionCode": 25,
+  "versionName": "0.9.7",
+  "apkUrl": "https://github.com/gy7604/HealthBridge-Updates/releases/download/v0.9.7/HealthBridge-0.9.7.apk",
+  "sha256": "970894b8f908f74345af2656338d7b8f90003feef2a698f9e0f02cba6af3fad9",
+  "sizeBytes": 14899566,
   "signingCertSha256": "9b76be478ce899ab17caba5282606b08d7f6feba074a94e9790017db2b77a69d",
-  "notes": "- 앱을 홈, 기록, 설정 탭으로 정리했습니다.\n- 홈에는 주요 건강 지표와 동기화, AI 건강 인사이트를 배치했습니다.\n- 상세 기록과 설정은 필요한 항목만 펼쳐 볼 수 있습니다."
+  "notes": "- 앱 이름을 몸이어로 바꾸고 새 아이콘을 적용했습니다.\n- 레트로 계기판의 글자와 카드 배치를 다듬었습니다.\n- 홈·기록·설정 탭과 Gemini 분석 흐름을 유지합니다."
 }
